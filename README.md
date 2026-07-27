@@ -429,7 +429,9 @@ Se você quiser contribuir, pode abrir uma issue ou pull request com:
 ## Contato
 
 **Ruan Pablo Matos do Sacramento**
+
 LinkedIn: `https://www.linkedin.com/in/ruan-pablo-matos/`
+
 E-mail: `ruankinu@gmail.com`
 
 ---
