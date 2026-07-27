@@ -2,6 +2,8 @@
 
 Pipeline ETL desenvolvido como projeto de estudo com foco em portfólio para Engenharia de Dados, demonstrando coleta automatizada, transformação e armazenamento de dados meteorológicos em uma arquitetura simples, escalável e próxima do que é usado em ambientes reais.
 
+Referência de estudo: youtube.com/@vbluuiza
+
 ## Sumário
 
 * [Sobre o projeto](#sobre-o-projeto)
